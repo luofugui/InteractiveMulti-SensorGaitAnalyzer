@@ -3,6 +3,6 @@
 # But not these files...
 !test.py
 !Readme.md
-requirements.txt
+!requirements.txt
 # Do not ignore .gitignore itself
 !.gitignore
