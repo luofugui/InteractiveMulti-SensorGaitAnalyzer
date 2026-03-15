@@ -37,7 +37,7 @@ Open the app and make sure to enable the following sensors:
 
 > **Format Conversion Tip:** If the Sensor Logger exports the microphone data as `.mp4` (such as `Microphone.mp4`), since the program requires a `.wav` file, please use the `ffmpeg` tool in the command line to convert it. The conversion command is:
 > ```bash
-> ffmpeg -i Microphone.mp4 Microphone.wav
+> ffmpeg -i Microphone.mp4 -vn -acodec pcm_s16le -ar 48000 -ac 1 Microphone.wav
 > ```
 
 ### 4. Python Environment Setup
