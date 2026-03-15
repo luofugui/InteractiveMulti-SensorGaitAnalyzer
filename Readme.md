@@ -1,0 +1,49 @@
+# Interactive Multi-Sensor Gait Analyzer
+
+This is an interactive multi-sensor visualization and analysis tool based on Python. It is used for synchronized playback and analysis of various sensor data (including accelerometer, gyroscope, orientation, gravity), microphone audio, and camera video frames collected from a smartphone.
+
+## Instructions
+
+### 1. Data Collection Preparation
+First, download the **Sensor Logger** app on your iPhone.
+
+Open the app and make sure to enable the following sensors:
+*   **Accelerometer**
+*   **Gravity**
+*   **Gyroscope**
+*   **Orientation**
+*   **Microphone**
+*   **Vision / Camera**
+
+> **Note:** Please set the sampling rate of all the above sensors to **MAX** to ensure the accuracy of data alignment.
+
+### 2. Record Data
+*   When ready, tap **Start Recording** in the app.
+*   Record about **20 to 30 seconds** of sensor data (for example, while walking).
+*   Stop recording when finished.
+
+### 3. Export and Organize Data
+*   In the app's data history list, select the just-recorded data and export/upload it.
+*   Send the exported data package (usually a ZIP file) to your computer and extract it.
+*   Make sure the extracted folder contains the following files required for running the program, and place them in the **same directory** as `test.py`:
+    *   `Accelerometer.csv`
+    *   `Gravity.csv`
+    *   `Gyroscope.csv`
+    *   `Orientation.csv`
+    *   `Microphone.wav`
+    *   `Camera/` (a folder containing a sequence of `.jpg` images)
+
+> **Format Conversion Tip:** If the Sensor Logger exports the microphone data as `.mp4` (such as `Microphone.mp4`), since the program requires a `.wav` file, please use the `ffmpeg` tool in the command line to convert it. The conversion command is:
+> ```bash
+> ffmpeg -i Microphone.mp4 Microphone.wav
+> ```
+
+### 4. Run the Program
+Before running the program, make sure you have installed the required dependencies in your Python environment:
+```bash
+pip install pandas numpy matplotlib scipy sounddevice Pillow
+```
+Then run the program in the terminal:
+```bash
+python test.py
+```

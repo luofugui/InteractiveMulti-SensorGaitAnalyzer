@@ -1,0 +1,8 @@
+# Ignore everything
+*
+# But not these files...
+!test.py
+!.venv/
+!Readme.md
+# Do not ignore .gitignore itself
+!.gitignore
