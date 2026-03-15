@@ -40,7 +40,29 @@ Open the app and make sure to enable the following sensors:
 > ffmpeg -i Microphone.mp4 Microphone.wav
 > ```
 
-### 4. Run the Program
+### 4. Python Environment Setup
+
+1. Create a virtual environment in the project root directory:
+   ```bash
+   python3 -m venv .venv
+   ```
+2. Activate the virtual environment:
+   - macOS/Linux:
+     ```bash
+     source .venv/bin/activate
+     ```
+   - Windows:
+     ```cmd
+     .venv\Scripts\activate
+     ```
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+This will ensure your environment matches the developer's setup.
+
+### 5. Run the Program
 Before running the program, make sure you have installed the required dependencies in your Python environment:
 ```bash
 pip install pandas numpy matplotlib scipy sounddevice Pillow
