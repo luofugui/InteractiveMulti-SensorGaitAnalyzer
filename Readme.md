@@ -5,7 +5,9 @@ This is an interactive multi-sensor visualization and analysis tool based on Pyt
 ## Instructions
 
 ### 1. Data Collection Preparation
-First, download the **Sensor Logger** app on your iPhone.
+First, download the **Sensor Logger** app on your iPhone or Android device 
+
+Link：https://www.tszheichoi.com/sensorlogger.
 
 Open the app and make sure to enable the following sensors:
 *   **Accelerometer**
