@@ -4,7 +4,7 @@ This is an interactive multi-sensor visualization and analysis tool based on Pyt
 
 ## Demo Video
 
-We tested four scenarios. The testing notes and important considerations are documented in [Google Drive](https://drive.google.com/drive/folders/1L3fWDAN-xqh950dO2uavPVN3kWTC4mrQ?usp=drive_link).
+We tested four scenarios. The testing [note](https://docs.google.com/document/d/1qhJs5MMBbzIZ3mfx8FmZ6rXmNf9stO7NF_swqMr9B_Q/edit?usp=sharing) and important considerations are documented in [Google Drive](https://drive.google.com/drive/folders/1L3fWDAN-xqh950dO2uavPVN3kWTC4mrQ?usp=drive_link).
 
 - **On Carpet**
   - [Barefoot](https://drive.google.com/file/d/1RGJ1jmwS1iObl7AwimuGDHcvswM_oBqR/view?usp=sharing)
