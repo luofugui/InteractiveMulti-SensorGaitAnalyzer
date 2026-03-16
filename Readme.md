@@ -2,12 +2,22 @@
 
 This is an interactive multi-sensor visualization and analysis tool based on Python. It is used for synchronized playback and analysis of various sensor data (including accelerometer, gyroscope, orientation, gravity), microphone audio, and camera video frames collected from a smartphone.
 
+## Demo Video
+
+We tested four scenarios. The testing notes and important considerations are documented in [Google Drive](GOOGLE_DRIVE_LINK).
+
+- **On Carpet**
+  - [Barefoot](https://drive.google.com/file/d/1RGJ1jmwS1iObl7AwimuGDHcvswM_oBqR/view?usp=sharing)
+  - [With Shoes On](https://drive.google.com/file/d/1Z1Xicx7cu1g9cG93AhBN7uCAjiOzQiiN/view?usp=drive_link)
+
+- **On Floor**
+  - [Barefoot](https://drive.google.com/file/d/1sv5Chy712kraFnov4zSlvla2kluq2m7G/view?usp=drive_link)
+  - [With Shoes On](https://drive.google.com/file/d/1TWTCRhXNf8AKH8RfdGhb0qoibHLTe-5E/view?usp=sharing)
+
 ## Instructions
 
 ### 1. Data Collection Preparation
-First, download the **Sensor Logger** app on your iPhone or Android device 
-
-Link：https://www.tszheichoi.com/sensorlogger.
+First, download the [**Sensor Logger**](https://www.tszheichoi.com/sensorlogger) app on your iPhone or Android device.
 
 Open the app and make sure to enable the following sensors:
 *   **Accelerometer**
